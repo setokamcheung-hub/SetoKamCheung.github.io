@@ -35,3 +35,7 @@
 .button-outline:hover {
   opacity: 1;
 }
+.js-enabled .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
